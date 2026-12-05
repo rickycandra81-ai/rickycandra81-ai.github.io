@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DailyPOV Studio</title>
+<meta name="description" content="DailyPOV Studio is a personal desktop video editing tool for creating daily point-of-view (POV) vlog videos.">
+<!--
+  TIKTOK URL VERIFICATION
+  Saat kamu klik "URL properties" -> "Add property" di TikTok for Developers,
+  TikTok akan memberi satu baris meta tag seperti:
+
+    <meta name="tiktok-developers-site-verification" content="AbCdEf123456" />
+
+  Hapus tanda komentar di bawah dan ganti isinya dengan yang TikTok berikan,
+  lalu commit. Baru setelah itu klik tombol Verify di TikTok.
+-->
+<!-- <meta name="tiktok-developers-site-verification" content="PASTE_CONTENT_FROM_TIKTOK_HERE"> -->
+<style>
+  :root{
+    --bg:#0d1219; --surface:#151d28; --line:#303d4e;
+    --text:#eef3f9; --muted:#a7b6c8; --accent:#86dff3;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:720px; margin:0 auto; padding:64px 24px 96px}
+  .brand{display:inline-block; font-size:.75rem; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--accent); border:1px solid var(--line); border-radius:999px; padding:5px 12px; margin-bottom:26px}
+  h1{font-size:2.1rem; line-height:1.15; letter-spacing:-.025em; margin:0 0 14px}
+  h2{font-size:1.05rem; letter-spacing:-.01em; margin:34px 0 10px}
+  p{color:var(--muted); margin:0 0 14px}
+  ul{color:var(--muted); margin:0 0 14px; padding-left:20px}
+  li{margin:6px 0}
+  a{color:var(--accent)}
+  .card{background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:22px 24px; margin:28px 0}
+  .card p:last-child{margin-bottom:0}
+  .links{display:flex; gap:18px; flex-wrap:wrap; margin-top:22px; font-size:.95rem}
+  footer{margin-top:52px; padding-top:22px; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem}
+  code{background:#1b2431; border:1px solid var(--line); border-radius:5px; padding:1px 6px; font-size:.9em}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <span class="brand">DailyPOV Studio</span>
+
+  <h1>A personal desktop video editor for daily POV vlogs</h1>
+
+  <p>
+    DailyPOV Studio is a personal desktop video editing tool for creating daily
+    point-of-view (POV) vlog videos. It runs locally on the creator's own computer.
+  </p>
+
+  <p>
+    The creator selects raw footage, the app renders a finished vertical video, and the
+    creator can send that video to their own TikTok account as a draft using TikTok's
+    Content Posting API.
+  </p>
+
+  <div class="card">
+    <h2>How it works</h2>
+    <ul>
+      <li>Platform: Windows desktop application</li>
+      <li>Single user: the creator's own TikTok account only</li>
+      <li>No public hosting, no user accounts, no analytics</li>
+      <li>TikTok integration: Login Kit (authorization) and Content Posting API
+          (uploading the creator's own videos to their own drafts)</li>
+    </ul>
+    <p>
+      Every upload is started manually by the creator. Nothing is published publicly and
+      no content is auto-posted. All credentials are stored on the creator's own computer.
+    </p>
+  </div>
+
+  <h2>Contact</h2>
+  <p>Questions about this application: <a href="mailto:ricky.candra81@gmail.com">ricky.candra81@gmail.com</a></p>
+
+  <div class="links">
+    <a href="terms.html">Terms of Service</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </div>
+
+  <footer>
+    DailyPOV Studio &middot; Last updated 5 December 2026
+  </footer>
+
+</div>
+</body>
+</html>
